@@ -1,5 +1,5 @@
 -- Kaze Hub loader: asks for a key, checks it on the server, then loads the real script.
-local SERVER = "http://kazehub.wispbyte.org:13440"
+local SERVER = "http://kazehub.duckdns.org:13440"
 local KEY_FILE = "KazeSongs/key.txt"
 
 local Http = game:GetService("HttpService")
